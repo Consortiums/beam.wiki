@@ -9,6 +9,9 @@ Onboarding experience includes a set of onboarding tasks. Each onboarding task c
 Detailed requirements for onboarding tasks and onboarding experience template are as below
 
 ## Onboarding tasks
+### Question and Answers(Single line , multi line and choice)
+### Information or reminder Cards 
+### Sign-up form
 
 # Event Planner
 
