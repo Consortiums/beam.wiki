@@ -9,9 +9,7 @@ Onboarding experience includes a set of onboarding tasks. Each onboarding task c
 Detailed requirements for onboarding tasks and onboarding experience template are as below
 
 ## Onboarding tasks
-* 
 
-## Onboarding tasks
 # Event Planner
 
 
